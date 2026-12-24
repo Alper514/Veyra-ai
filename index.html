@@ -222,8 +222,7 @@
     <h2>Veyra'yı dene</h2>
     <p>Windows 10/11 için tek dosyalık uygulama. Kurulum gerektirmez.</p>
     <div class="btn-row">
-      <!-- GİZLİ FORM İLE DOĞRUDAN İNDİRME -->
-      <a class="btn btn-primary" href="javascript:void(0)" onclick="downloadVeyra()">Veyra.exe İndir</a>
+      <a class="btn btn-primary" href="https://github.com/Alper514/Veyra-ai/releases/download/v1.0/Veyra.exe">Veyra.exe İndir</a>
       <a class="btn btn-secondary" href="https://github.com/Alper514/Veyra-ai" target="_blank">GitHub</a>
     </div>
     <div class="note">
@@ -238,35 +237,6 @@
 </footer>
 
 <script>
-  // Drive onay sayfasini atlayip dogrudan indirme formu gonderir
-  function downloadVeyra() {
-    const form = document.createElement("form");
-    form.method = "GET";
-    form.action = "https://drive.usercontent.google.com/download";
-    form.style.display = "none";
-
-    const params = {
-      id: "1403U7kByZb_453WdQW_jb9eLhTsmtRpV",
-      export: "download",
-      authuser: "0",
-      confirm: "t",
-      uuid: "5230a37e-bd68-4e79-8474-ecaad483f259",
-      at: "AHZVoIPChR9K1txeQUFI2_xg66dy:1798117625629"
-    };
-
-    for (const key in params) {
-      const input = document.createElement("input");
-      input.type = "hidden";
-      input.name = key;
-      input.value = params[key];
-      form.appendChild(input);
-    }
-
-    document.body.appendChild(form);
-    form.submit();
-    document.body.removeChild(form);
-  }
-
   const replies = [
     "Bunu hemen yapabilirim. Biraz daha detay verir misin?",
     "Anladım. Sana adım adım anlatayım.",
